@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/icon.png" alt="Satisfaction Files Logo" width="110" />
+  <img src="icon.png" alt="Satisfaction Files Logo" width="110" />
   <h1>Satisfaction Files</h1>
   <p><strong>A fast, modern, and keyboard-first replacement for the Windows File Explorer.</strong></p>
 
@@ -21,7 +21,7 @@
 
 ## Why Satisfaction Files?
 
-The default Windows File Explorer feels dated, slows down in large directories, and gets in the way of fast workflows. **Satisfaction Files** rethinks file management from the ground up—blending Windows 11 Fluent aesthetics, browser-style tabs, dual-pane speed, and instant keyboard control into one responsive workspace.
+The default Windows File Explorer feels dated, slows down in large directories, and gets in the way of fast workflows. **Satisfaction Files** rethinks file management from the ground up—combining clean Fluent-inspired UI design, browser-style tabs, dual-pane speed, and instant keyboard navigation in one focused workspace.
 
 > **Screenshot Placeholder:** Add a hero screenshot or GIF of the Dark Mode UI, tabs, and Split-View here (`assets/hero-preview.png` or `assets/hero-demo.gif`).
 
@@ -30,15 +30,15 @@ The default Windows File Explorer feels dated, slows down in large directories, 
 ## Features
 
 - **Instant Fuzzy Search (`Ctrl + K`)**  
-  Jump straight to files, folders, tags, and text matches in milliseconds, and narrow results fast using filter chips (`Code`, `Documents`, `Media`, `> 100 MB`, `Modified Today`).
-- **True Multi-Tab & Split-View Workflow**  
-  Keep multiple directories open in tabs or toggle dual-pane **Split-View** to move and compare files without endless window juggling.
+  Jump straight to files, folders, tags, and text matches in milliseconds, and narrow down results quickly with filter chips (`Code`, `Documents`, `Media`, `> 100 MB`, `Modified Today`).
+- **Multi-Tab & Split-View Workflow**  
+  Keep multiple folders open in tabs or toggle dual-pane **Split-View** to move, copy, and compare files without juggling separate windows.
 - **Three Flexible Layouts**  
-  Switch on the fly between **List**, **Grid**, and **Miller Columns** for effortless navigation through deep folder trees.
+  Switch seamlessly between **List**, **Grid**, and **Miller Columns** for fast navigation through deep folder hierarchies.
 - **Quick-Look & Live Editor (`Space`)**  
-  Inspect images, Markdown, PDFs, and videos on the spot—or edit config and code files directly without leaving your flow.
+  Preview images, Markdown, PDFs, and videos immediately—or edit text and code files right inside the built-in viewer without breaking your flow.
 - **Built for Speed**  
-  Snappy interactions, clean directory indexing, and a focused interface that stays out of your way.
+  Snappy interactions, fast search and indexing, and a clean interface designed to stay out of your way.
 - **Dark & Light Themes**  
   Crafted with a crisp dark theme by default and full light-mode support.
 
@@ -48,8 +48,8 @@ The default Windows File Explorer feels dated, slows down in large directories, 
 
 ## Download & Installation
 
-1. Head to the **[Releases](https://github.com/M3wzs/Satisfaction-Files/releases)** section.
-2. Grab the latest installer (`SatisfactionFiles-Setup-x64.exe`) or portable ZIP package.
+1. Go to the **[Releases](https://github.com/M3wzs/Satisfaction-Files/releases)** page.
+2. Download the latest installer (`SatisfactionFiles-Setup-x64.exe`) or portable ZIP archive.
 3. Run the installer and launch **Satisfaction Files**.
 
 ### Build from Source
